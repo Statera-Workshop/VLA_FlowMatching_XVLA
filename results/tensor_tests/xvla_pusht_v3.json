@@ -1,0 +1,173 @@
+{
+ "name": "xvla_pusht_v3",
+ "args": {
+  "name": "xvla_pusht_v3",
+  "type": null,
+  "path": "lerobot/xvla-base",
+  "repo": "lerobot/pusht",
+  "root": null,
+  "batch": 1,
+  "overfit_steps": 400,
+  "overfit_lr": 0.0001,
+  "bf16": true,
+  "rename": "{\"observation.image\":\"observation.images.image\"}",
+  "cast_bf16": true,
+  "fp32_trainable": true,
+  "set": [
+   "action_mode=auto",
+   "freeze_vision_encoder=True",
+   "freeze_language_encoder=True"
+  ],
+  "device": "cuda",
+  "out": "~/VLA_Wave1/tensor_tests"
+ },
+ "items": {
+  "T0_env": {
+   "status": "PASS",
+   "python": "3.12.16",
+   "torch": "2.15.0+cu132",
+   "lerobot": "0.7.0",
+   "cuda": true,
+   "device": "cuda",
+   "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+   "cuda_rt": "13.2"
+  },
+  "G1_count": {
+   "status": "PASS",
+   "episodes": 206,
+   "frames": 25650,
+   "fps": 10
+  },
+  "T1_provenance": {
+   "status": "PASS",
+   "revision": "cdb7964e4fe842935d671bfab5a5ebe00a96648c",
+   "license": "apache-2.0"
+  },
+  "T2_strict_load": {
+   "status": "PASS",
+   "sha256": "f05bc0fab1c9523d7f5d6b41a651313641ca2227a88822249845da8e20e036c9",
+   "key_remap": true,
+   "n_missing": 0,
+   "n_unexpected": 0,
+   "missing": [],
+   "unexpected": [],
+   "params_total": 879482456,
+   "params_trainable": 310977112
+  },
+  "T3_shape": {
+   "status": "PASS",
+   "loss_shape": [],
+   "action": [
+    1,
+    2
+   ],
+   "chunk": null,
+   "action_dim": 2,
+   "param_dtype": "torch.bfloat16"
+  },
+  "T4_numeric": {
+   "status": "PASS",
+   "loss": 0.4487064480781555,
+   "nonfinite_grads": 0
+  },
+  "T5_update": {
+   "status": "PASS",
+   "n_unchanged": 1,
+   "n_zero_grad_structural": 1,
+   "zero_grad": [
+    "model.transformer.aux_visual_proj.weight"
+   ],
+   "n_lost_update": 0,
+   "lost_update": [],
+   "n_no_grad": 0,
+   "no_grad": [],
+   "n_frozen_changed": 0,
+   "trainable_dtypes": [
+    "torch.float32"
+   ]
+  },
+  "T6_determinism": {
+   "status": "PASS",
+   "max_abs_diff": 0.0,
+   "tol": 0.01
+  },
+  "T7_reference": {
+   "status": "INFO",
+   "note": "no official reference output for this dataset; GPU/CPU cross-check in Wave report"
+  },
+  "T8_resource": {
+   "status": "PASS",
+   "latency_ms_median": 103.69,
+   "train_peak_GiB": 6.857,
+   "batch": 1,
+   "note": "reset() before each call -> full chunk inference"
+  },
+  "G4_overfit": {
+   "status": "PASS",
+   "first20": 0.04682,
+   "last20": 0.0,
+   "ratio": 0.0,
+   "steps": 400,
+   "lr": 0.0001,
+   "curve": [
+    0.08977,
+    0.00062,
+    0.00041,
+    0.00022,
+    6e-05,
+    1e-05,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "time": "2026-12-02 07:39:31",
+ "cast_bf16": true,
+ "fp32_cast": {
+  "n": 305,
+  "names": [
+   "model.vlm.multi_modal_projector.image_projection.weight",
+   "model.vlm.multi_modal_projector.image_proj_norm.weight",
+   "model.vlm.multi_modal_projector.image_proj_norm.bias",
+   "model.vlm.multi_modal_projector.image_position_embed.row_embeddings.weight",
+   "model.vlm.multi_modal_projector.image_position_embed.column_embeddings.weight",
+   "model.transformer.pos_emb",
+   "model.transformer.blocks.0.norm1.weight",
+   "model.transformer.blocks.0.norm1.bias",
+   "model.transformer.blocks.0.norm2.weight",
+   "model.transformer.blocks.0.norm2.bias",
+   "model.transformer.blocks.0.attn.qkv.weight",
+   "model.transformer.blocks.0.attn.qkv.bias",
+   "model.transformer.blocks.0.attn.proj.weight",
+   "model.transformer.blocks.0.attn.proj.bias",
+   "model.transformer.blocks.0.mlp.fc1.weight",
+   "model.transformer.blocks.0.mlp.fc1.bias",
+   "model.transformer.blocks.0.mlp.fc2.weight",
+   "model.transformer.blocks.0.mlp.fc2.bias",
+   "model.transformer.blocks.1.norm1.weight",
+   "model.transformer.blocks.1.norm1.bias",
+   "model.transformer.blocks.1.norm2.weight",
+   "model.transformer.blocks.1.norm2.bias",
+   "model.transformer.blocks.1.attn.qkv.weight",
+   "model.transformer.blocks.1.attn.qkv.bias",
+   "model.transformer.blocks.1.attn.proj.weight",
+   "model.transformer.blocks.1.attn.proj.bias",
+   "model.transformer.blocks.1.mlp.fc1.weight",
+   "model.transformer.blocks.1.mlp.fc1.bias",
+   "model.transformer.blocks.1.mlp.fc2.weight",
+   "model.transformer.blocks.1.mlp.fc2.bias",
+   "model.transformer.blocks.2.norm1.weight",
+   "model.transformer.blocks.2.norm1.bias",
+   "model.transformer.blocks.2.norm2.weight",
+   "model.transformer.blocks.2.norm2.bias",
+   "model.transformer.blocks.2.attn.qkv.weight",
+   "model.transformer.blocks.2.attn.qkv.bias",
+   "model.transformer.blocks.2.attn.proj.weight",
+   "model.transformer.blocks.2.attn.proj.bias",
+   "model.transformer.blocks.2.mlp.fc1.weight",
+   "model.transformer.blocks.2.mlp.fc1.bias"
+  ]
+ },
+ "verdict": "PASS",
+ "fails": []
+}
