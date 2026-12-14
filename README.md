@@ -29,17 +29,21 @@ Ubuntu, one RTX 4070 Laptop GPU (8 GB), Python 3.12, PyTorch 2.10+, LeRobot 0.7.
 
 **Findings.**
 
-- **Data efficiency on SoC-Reach** (last checkpoint, n8; success / follow / habit): 200 episodes 0.56 / 0.61 / 0.06 (2 seeds); 500 episodes 0.85 / 0.85 / 0.04 (2 seeds); 2,000 episodes 0.96 / 0.96 / 0.04 (3 seeds); 10,000 episodes 0.97 / 0.98 / 0.04 (3 seeds).
-- **Compared with SmolVLA** (robot-pretrained, batch 8, 80k steps): 2,000 episodes 0.25 / 0.21; 50,000 episodes 0.88 / 0.88. X-VLA trains with batch 1, i.e. it sees 60,000 samples in 60k steps against SmolVLA's 640,000.
+- **Data efficiency on SoC-Reach** (last checkpoint, n8; success / follow / habit): 50 episodes 0.08 / 0.09 / 0.10 (2 seeds); 100 episodes 0.16 / 0.19 / 0.07 (3 seeds); 200 episodes 0.56 / 0.61 / 0.05 (3 seeds); 300 episodes 0.72 / 0.77 / 0.07 (2 seeds); 500 episodes 0.85 / 0.86 / 0.04 (3 seeds); 1,000 episodes 0.94 / 0.92 / 0.04 (2 seeds); 2,000 episodes 0.96 / 0.96 / 0.04 (3 seeds); 10,000 episodes 0.97 / 0.98 / 0.04 (3 seeds).
+- **Compared with SmolVLA** (robot-pretrained, batch 8, 80k steps): 2,000 episodes 0.25 / 0.21; 50,000 episodes 0.89 / 0.88. X-VLA trains with batch 1, i.e. it sees 60,000 samples in 60k steps against SmolVLA's 640,000.
 - **PushT fails** (contact-rich, one instruction): 0.0 % success, max coverage 0.41 at 60000 steps (2 seeds), n8 3.0 %, against 40.0 % for Diffusion Policy. The held-out loss stops falling at about 36k steps. With frozen encoders and batch 1 the 96 x 96 image may not localise the T precisely enough; unfreezing the encoders needs about 5 GB more than 8 GB allows.
 
 ### SoC-Reach language grounding (200 scenes, last checkpoint)
 
 | Run | Execution | Seeds | Success, own instruction (range) | Follow, swapped instruction (range) | Habit, swapped (range) | Best follow (step) |
 | --- | --- | --- | --- | --- | --- | --- |
+| `socreach100_xvla` | n_action_steps=8 | 3 | 0.157 (0.020) | 0.187 (0.005) | 0.070 (0.025) | 0.215 (16000) |
 | `socreach10k_xvla` | n_action_steps=8 | 3 | 0.975 (0.000) | 0.980 (0.010) | 0.042 (0.015) | 0.982 (38000) |
-| `socreach200_xvla` | n_action_steps=8 | 2 | 0.560 (0.040) | 0.607 (0.035) | 0.055 (0.000) | 0.647 (15000) |
-| `socreach500_xvla` | n_action_steps=8 | 2 | 0.855 (0.060) | 0.855 (0.000) | 0.045 (0.010) | 0.865 (25500) |
+| `socreach1k_xvla` | n_action_steps=8 | 2 | 0.938 (0.005) | 0.917 (0.005) | 0.038 (0.005) | 0.927 (27000) |
+| `socreach200_xvla` | n_action_steps=8 | 3 | 0.565 (0.040) | 0.607 (0.035) | 0.053 (0.005) | 0.653 (14000) |
+| `socreach300_xvla` | n_action_steps=8 | 2 | 0.720 (0.000) | 0.765 (0.010) | 0.065 (0.010) | 0.775 (21000) |
+| `socreach500_xvla` | n_action_steps=8 | 3 | 0.848 (0.060) | 0.857 (0.005) | 0.042 (0.015) | 0.863 (27000) |
+| `socreach50_xvla` | n_action_steps=8 | 2 | 0.077 (0.025) | 0.085 (0.000) | 0.098 (0.015) | 0.098 (19500) |
 | `socreach_xvla` | n_action_steps=8 | 3 | 0.962 (0.010) | 0.965 (0.010) | 0.043 (0.010) | 0.973 (42000) |
 
 ### Tensor test

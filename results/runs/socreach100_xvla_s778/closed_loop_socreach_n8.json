@@ -1,0 +1,162 @@
+[
+ {
+  "step": 3000,
+  "true": {
+   "n": 200,
+   "mean_steps": 36.74,
+   "success": 0.125
+  },
+  "swap": {
+   "n": 200,
+   "mean_steps": 36.64,
+   "follow": 0.14,
+   "habit": 0.065
+  },
+  "sec": 134.8,
+  "n_action_steps": 8
+ },
+ {
+  "step": 6000,
+  "true": {
+   "n": 200,
+   "mean_steps": 36.77,
+   "success": 0.12
+  },
+  "swap": {
+   "n": 200,
+   "mean_steps": 36.26,
+   "follow": 0.16,
+   "habit": 0.06
+  },
+  "sec": 135.1,
+  "n_action_steps": 8
+ },
+ {
+  "step": 9000,
+  "true": {
+   "n": 200,
+   "mean_steps": 36.73,
+   "success": 0.135
+  },
+  "swap": {
+   "n": 200,
+   "mean_steps": 36.3,
+   "follow": 0.18,
+   "habit": 0.065
+  },
+  "sec": 134.9,
+  "n_action_steps": 8
+ },
+ {
+  "step": 12000,
+  "true": {
+   "n": 200,
+   "mean_steps": 37.05,
+   "success": 0.11
+  },
+  "swap": {
+   "n": 200,
+   "mean_steps": 36.07,
+   "follow": 0.165,
+   "habit": 0.06
+  },
+  "sec": 136.0,
+  "n_action_steps": 8
+ },
+ {
+  "step": 15000,
+  "true": {
+   "n": 200,
+   "mean_steps": 36.55,
+   "success": 0.135
+  },
+  "swap": {
+   "n": 200,
+   "mean_steps": 36.47,
+   "follow": 0.15,
+   "habit": 0.095
+  },
+  "sec": 135.4,
+  "n_action_steps": 8
+ },
+ {
+  "step": 18000,
+  "true": {
+   "n": 200,
+   "mean_steps": 36.59,
+   "success": 0.13
+  },
+  "swap": {
+   "n": 200,
+   "mean_steps": 35.23,
+   "follow": 0.2,
+   "habit": 0.06
+  },
+  "sec": 134.1,
+  "n_action_steps": 8
+ },
+ {
+  "step": 21000,
+  "true": {
+   "n": 200,
+   "mean_steps": 36.3,
+   "success": 0.15
+  },
+  "swap": {
+   "n": 200,
+   "mean_steps": 35.75,
+   "follow": 0.18,
+   "habit": 0.055
+  },
+  "sec": 134.0,
+  "n_action_steps": 8
+ },
+ {
+  "step": 24000,
+  "true": {
+   "n": 200,
+   "mean_steps": 36.78,
+   "success": 0.12
+  },
+  "swap": {
+   "n": 200,
+   "mean_steps": 35.62,
+   "follow": 0.19,
+   "habit": 0.055
+  },
+  "sec": 133.4,
+  "n_action_steps": 8
+ },
+ {
+  "step": 27000,
+  "true": {
+   "n": 200,
+   "mean_steps": 36.99,
+   "success": 0.115
+  },
+  "swap": {
+   "n": 200,
+   "mean_steps": 35.69,
+   "follow": 0.18,
+   "habit": 0.06
+  },
+  "sec": 133.7,
+  "n_action_steps": 8
+ },
+ {
+  "step": 30000,
+  "true": {
+   "n": 200,
+   "mean_steps": 36.3,
+   "success": 0.145
+  },
+  "swap": {
+   "n": 200,
+   "mean_steps": 35.58,
+   "follow": 0.185,
+   "habit": 0.06
+  },
+  "sec": 133.4,
+  "n_action_steps": 8
+ }
+]
